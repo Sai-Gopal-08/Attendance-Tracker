@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">AttendanceTrackerSimple</string>
+    <string name="days">Days</string>
+
+    <string name="message_attendance_full">You\'ve attended the office every working day this month. That\'s dedication!</string>
+    <string name="message_attendance_above">You\'re at %1$d%% office attendance — above your monthly goal. Great work!</string>
+    <string name="message_attendance_meeting">You\'ve hit the minimum requirement for this month. Good job!</string>
+    <string name="message_attendance_below">You\'re at %1$d%% attendance this month — keep going to meet your office goal!</string>
+    <string name="fab_mark_attendance">Mark Attendance</string>
+    <string name="fab_undo_attendance">Undo Attendance</string>
+    <string name="cd_filter_attendance">Filter attendance options</string>
+    <string name="cd_filter_option">Filter by %1$s</string>
+    <string name="edit_icon">Edit Icon</string>
+
+    <string name="label_present">Present</string>
+    <string name="label_leave">Leave</string>
+    <string name="label_wfh">WFH</string>
+    <string name="label_weekend">Weekend</string>
+    <string name="label_unmarked">Unmarked</string>
+
+    <string name="cd_edit">Edit icon</string>
+    <string name="previous_year_iconButton_description">Previous Year</string>
+    <string name="next_year_iconButton_description">Next Year</string>
+
+    <string name="bottomNav_home_title">Home</string>
+    <string name="bottomNav_history_title">History</string>
+    <string name="monthly_details">Monthly Details</string>
+    <string name="monthly_overview">Monthly overview</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_present">Present</string>
+    <string name="filter_wfh">WFH</string>
+    <string name="filter_leave">Leave</string>
+    <string name="filter_office">Office</string>
+
+    <string name="edit_modal_close_desc">Close edit modal</string>
+    <string name="edit_modal_update_attendance_button_text">Update Attendance</string>
+    <string name="edit_modal_description">Where do you think you are on this day?</string>
+    <string name="edit_modal_title">%1$d %2$s %3$d</string>
+    <string name="edit_modal_update_error_msg">Record can\'t be updated. Please try later!!</string>
+
+    <string name="snackBar_action_label_ok">OK</string>
+    <string name="snackBar_action_label_undo">Undo</string>
+    <string name="snackBar_action_label_retry">Retry</string>
+
+    <string name="snackBar_message_attendance_marked">Attendance for today marked as %1$s</string>
+    <string name="snackBar_message_attendance_undo">Attendance undone for today</string>
+    <string name="snackBar_message_attendance_updated">Attendance for today updated to %1$s</string>
+    <string name="snackBar_message_error_generic">Something went wrong. Please try again.</string>
+    <string name="snackBar_message_error_no_undo">Cannot undo attendance marking</string>
+    <string name="snackBar_message_error_no_update">Cannot update attendance for today!</string>
+    <string name="snackBar_message_error_no_data">No attendance data available</string>
+    <string name="sticky_monthly_header">%1$s Month %2$d</string>
+
+    <string name="generic_error_msg">Something went wrong.</string>
+
+    <string name="info_icon">Info icon</string>
+
+    <string name="first_time_no_data_icon_desc">First Time No Data</string>
+    <string name="generic_no_data_icon_desc">No data found</string>
+    <string name="empty_state_no_data">Oooooopsieezz. No records found.</string>
+    <string name="empty_state_first_time_tip">If this is your first time coming here,
+        add attendance for today in the Home screen and then come here to see/edit the status</string>
+    <string name="empty_state_filter_no_data_tip">Try clearing or changing the filter. You might see your attendance.</string>
+    <string name="empty_state_year_no_data_tip">This year you did\'t even go to office.
+        Try navigating to some other year where you actually went to office.</string>
+
+    <string name="monthly_stats_working_days">Days you\'re destined to work in %1$s: %2$d</string>
+    <string name="monthly_stats_worked_days">Days spent mastering office games in %1$s: %2$d</string>
+    <string name="monthly_stats_wfh_days">Days you wore pajamas to meetings in %1$s: %2$d</string>
+    <string name="monthly_stats_leave_days">Days you set a new record for laziness in %1$s: %2$d</string>
+
+
+</resources>

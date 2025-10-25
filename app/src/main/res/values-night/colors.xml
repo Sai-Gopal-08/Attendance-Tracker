@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="screen_bg">#121212</color>
+    <color name="card_bg">#1E1E1E</color>
+    <color name="pie_bg">#2A2A2A</color>
+    <color name="pie_inner_circle">#1C1C1C</color>
+
+    <!-- Progress Colors -->
+    <color name="progress_good">#388E3C</color> <!-- Muted green for dark mode -->
+    <color name="progress_warn">#FFA000</color> <!-- Muted amber for dark mode -->
+    <color name="progress_low">#C62828</color> <!-- Muted red for dark mode -->
+
+    <!-- Text -->
+    <color name="primary_text">#FFFFFF</color>
+    <color name="pie_text_primary">#E0E0E0</color> <!-- Soft white for dark mode -->
+    <color name="pie_text_secondary">#BDBDBD</color>
+    <color name="progress_text_good">#4B6E57</color> <!-- Softer, desaturated green for dark mode status text -->
+    <color name="progress_text_warn">#B38F3A</color> <!-- Softer, desaturated amber for dark mode status text -->
+    <color name="progress_text_low">#8B3A3A</color> <!-- Softer, desaturated red for dark mode status text -->
+
+    <!-- FAB -->
+    <color name="fab_mark_background">#26A69A</color> <!-- Vibrant teal for dark mode -->
+    <color name="fab_undo_background">#FF7043</color> <!-- Vivid orange for dark mode -->
+    <color name="fab_content">#EEEEEE</color>
+
+    <!-- Chip -->
+    <color name="color_chip_disabled_label">#757575</color>
+    <color name="color_chip_selected_bg">#1976D2</color>
+    <color name="color_chip_selected_text">#FFFFFF</color>
+    <color name="color_chip_unselected_bg">#37474F</color>
+    <color name="color_chip_unselected_text">#CFD8DC</color>
+
+    <!-- Attendance Status -->
+    <color name="color_attendance_present">#81C784</color>
+    <color name="color_attendance_absent">#EF9A9A</color>
+    <color name="color_attendance_warning">#FFD54F</color>
+
+    <!-- Date/History/Other -->
+    <color name="color_date_block_bg">#1F1F1F</color>
+    <color name="color_date_text">#ECEFF1</color>
+    <color name="color_divider_line">#2C2C2C</color>
+    <color name="color_date_chip_bg">#3A3A3A</color>
+    <color name="color_date_chip_highlight">#FF8A65</color>
+
+    <color name="status_present">#81C784</color>
+    <color name="status_leave">#E57373</color>
+    <color name="status_wfh">#64B5F6</color>
+    <color name="status_weekend">#757575</color>
+    <color name="status_unmarked">#757575</color>
+
+    <color name="history_screen_background">#121212</color>
+    <color name="edit_background">#004D40</color>
+    <color name="edit_icon_color">#B2DFDB</color>
+    <color name="sticky_header_bg">#2A3D4F</color>
+    <color name="non_sticky_header_bg">#1E1E1E</color>
+    <color name="sticky_header_text">#E0F2F1</color>
+    <color name="non_sticky_header_text">#B0BEC5</color>
+    <color name="toggle_checked_track">#4D9BFF</color>
+    <color name="toggle_unchecked_track">#37474F</color>
+    <color name="toggle_checked_thumb">#EEEEEE</color>
+    <color name="toggle_unchecked_thumb">#CFD8DC</color>
+    <color name="toggle_icon_tint">#B0BEC5</color>
+    <color name="toggle_card_checked_bg">#1E2A36</color>
+    <color name="toggle_card_unchecked_bg">#263238</color>
+    <color name="toggle_card_border">#37474F</color>
+    <!-- Unified Accent Colors -->
+    <color name="primary">#90CAF9</color>
+    <color name="secondary">#81C784</color>
+    <color name="error">#EF9A9A</color>
+    <color name="warning">#FFD54F</color>
+    <color name="background">#212121</color>
+    <color name="surface">#2A2A2A</color>
+    <color name="on_primary">#212121</color>
+    <color name="on_secondary">#212121</color>
+    <color name="on_error">#212121</color>
+    <color name="on_background">#F4F6FA</color>
+    <color name="color_filter_card_container">#1E2A36</color>
+
+    <color name="home_details_card_attendance_present">#81C784</color> <!-- Lighter green for dark -->
+    <color name="home_details_card_attendance_leave">#E57373</color> <!-- Lighter red for dark -->
+    <color name="home_details_card_attendance_wfh">#64B5F6</color> <!-- Lighter blue for dark -->
+    <color name="home_details_card_attendance_weekend">#757575</color> <!-- Darker grey for dark -->
+    <color name="home_details_card_attendance_card_bg">#22272E</color> <!-- Card background for dark -->
+    <color name="home_details_card_attendance_text_primary">#22272E</color> <!-- Text on colored circles in dark -->
+    <color name="home_details_card_attendance_text_secondary">#BDBDBD</color> <!-- Day-of-week text in dark -->
+    <color name="home_details_card_attendance_text_card">#FFFFFF</color> <!-- Card title text in dark -->
+    <color name="card_shadow_color">#BDBDBD</color>
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_selected">#90CAF9</color> <!-- Light blue for selected nav item in dark mode -->
+    <color name="bottom_nav_unselected">#BDBDBD</color> <!-- Light gray for unselected nav item in dark mode -->
+    <color name="bottom_nav_icon_selected_tint">#ECECEC</color> <!-- Off-white for selected icon tint in dark mode -->
+
+    <!-- Progress Button Colors -->
+    <color name="progress_button_container">#90CAF9</color> <!-- Example: lighter blue for night -->
+    <color name="progress_button_content">#212121</color> <!-- Example: dark text for night -->
+
+    <color name="info_border">#90CAF9</color> <!-- Lighter blue for dark backgrounds -->
+
+</resources>

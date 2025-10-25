@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Backgrounds -->
+    <color name="screen_bg">#F4F6FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="pie_bg">#E0E7F1</color>
+    <color name="pie_inner_circle">#FFFFFF</color> <!-- Clean white -->
+
+    <!-- Progress Colors -->
+    <color name="progress_good">#4CAF50</color>
+    <color name="progress_warn">#FFB300</color>
+    <color name="progress_low">#EF5350</color>
+
+    <!-- Text -->
+    <color name="primary_text">#1E1E1E</color>
+    <color name="pie_text_primary">#1E1E1E</color>   <!-- Rich black for count -->
+    <color name="pie_text_secondary">#757575</color> <!-- Medium gray for "Days" -->
+    <color name="progress_text_good">#388E3C</color> <!-- Darker green for status text in light mode -->
+    <color name="progress_text_warn">#FFA000</color> <!-- Darker amber for status text in light mode -->
+    <color name="progress_text_low">#C62828</color>  <!-- Darker red for status text in light mode -->
+
+    <!-- FAB -->
+    <color name="fab_mark_background">#1976D2</color> <!-- Green -->
+    <color name="fab_undo_background">#D32F2F</color> <!-- Red -->
+    <color name="fab_content">#FFFFFF</color> <!-- White text/icon -->
+
+    <!-- Chip -->
+    <color name="color_chip_disabled_label">#9E9E9E</color>        <!-- Muted gray for disabled -->
+
+    <color name="color_background">#FDF6EC</color>
+    <color name="color_filter_card_container">#D9E9FF</color>
+
+    <color name="color_chip_selected_bg">#1976D2</color>
+    <color name="color_chip_selected_text">#FFFFFF</color>
+    <color name="color_chip_unselected_bg">#B5D5FF</color>
+    <color name="color_chip_unselected_text">#212121</color>
+
+    <color name="color_attendance_present">#43A047</color>
+    <color name="color_attendance_absent">#D32F2F</color>
+    <color name="color_attendance_warning">#FFA000</color>
+
+    <color name="color_date_block_bg">#FDF2D6</color>
+    <color name="color_date_text">#212121</color>
+    <color name="color_divider_line">#E0E0E0</color>
+
+    <color name="color_date_chip_bg">#eddbc5</color>
+
+    <color name="color_date_chip_highlight">#FF6B3D</color>
+
+    <color name="status_present">#4CAF50</color>      <!-- Green 500 -->
+    <color name="status_leave">#F44336</color>        <!-- Red 500 -->
+    <color name="status_wfh">#2196F3</color>          <!-- Indigo 500 -->
+    <color name="status_weekend">#BDBDBD</color> <!-- Grey for weekend -->
+    <color name="status_unmarked">#BDBDBD</color>
+
+    <color name="history_screen_background">#FAF6EF</color>
+
+    <color name="edit_background">#E0F2F1</color> <!-- Light teal or blue for context -->
+    <color name="edit_icon_color">#00796B</color> <!-- Matching green-teal for icon -->
+
+    <!-- Sticky Header Background (matches existing filter card bg tone) -->
+    <color name="sticky_header_bg">#D9E9FF</color> <!-- Light blue from filter card -->
+
+    <!-- Non-Sticky Header Background (consistent with card background) -->
+    <color name="non_sticky_header_bg">#FFFFFF</color> <!-- Pure white -->
+
+    <!-- Sticky Header Text (dark neutral, clearly visible on blue) -->
+    <color name="sticky_header_text">#1A1A1A</color> <!-- Same as unselected chip label -->
+
+    <!-- Non-Sticky Header Text (slightly muted for hierarchy) -->
+    <color name="non_sticky_header_text">#4D4D4D</color> <!-- Balanced medium-dark gray -->
+
+    <!-- Toggle Switch -->
+    <color name="toggle_checked_track">#4D9BFF</color>       <!-- Bright blue (matches chip selected bg) -->
+    <color name="toggle_unchecked_track">#B5D5FF</color>     <!-- Light blue (matches chip unselected bg) -->
+    <color name="toggle_checked_thumb">#FFFFFF</color>       <!-- White -->
+    <color name="toggle_unchecked_thumb">@color/toggle_checked_thumb</color>     <!-- Rich dark gray -->
+    <color name="toggle_icon_tint">#4D4D4D</color>           <!-- Medium gray (non-sticky header text) -->
+
+    <!-- Toggle Card Backgrounds (Light) -->
+    <color name="toggle_card_checked_bg">#E3F2FD</color>    <!-- Very light blue, matches checked switch -->
+    <color name="toggle_card_unchecked_bg">#F1F8FF</color>  <!-- Faint blue tint, softer than track -->
+    <color name="toggle_card_border">#B5D5FF</color>        <!-- Match unchecked track -->
+
+    <!-- Additional Base Colors -->
+    <color name="primary">#1976D2</color> <!-- Blue for primary actions -->
+    <color name="secondary">#43A047</color> <!-- Green for present -->
+    <color name="error">#D32F2F</color> <!-- Red for absent/error -->
+    <color name="warning">#FFA000</color> <!-- Orange for warning -->
+    <color name="background">#F4F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_background">#212121</color>
+
+    <color name="home_details_card_attendance_present">#4CAF50</color> <!-- Green for present -->
+    <color name="home_details_card_attendance_leave">#F44336</color> <!-- Red for leave -->
+    <color name="home_details_card_attendance_wfh">#2196F3</color> <!-- Blue for WFH -->
+    <color name="home_details_card_attendance_weekend">#BDBDBD</color> <!-- Grey for weekend -->
+    <color name="home_details_card_attendance_card_bg">#FFFFFF</color> <!-- Card background for light -->
+    <color name="home_details_card_attendance_text_primary">#FFFFFF</color> <!-- Text on colored circles -->
+    <color name="home_details_card_attendance_text_secondary">#757575</color> <!-- Day-of-week text -->
+    <color name="home_details_card_attendance_text_card">#22272E</color> <!-- Card title text -->
+
+    <color name="card_shadow_color">#B0B0B0</color>
+
+    <!-- Bottom Navigation Colors -->
+    <color name="bottom_nav_selected">#1976D2</color> <!-- Blue for selected nav item -->
+    <color name="bottom_nav_unselected">#757575</color> <!-- Gray for unselected nav item -->
+
+    <color name="bottom_nav_icon_selected_tint">#FFFFFF</color> <!-- White for selected icon tint -->
+
+    <color name="progress_button_container">#1976D2</color>
+    <color name="progress_button_content">#FFFFFF</color>
+
+    <color name="info_border">#1976D2</color> <!-- A medium blue, matches your chip selected bg -->
+
+
+</resources>
